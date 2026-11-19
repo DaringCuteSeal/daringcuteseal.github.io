@@ -30,10 +30,7 @@ author_profile: true
 
 A 2D illustration containing one or more of your characters. See [#Size](#size) for pricing.
 
-Click the button below for further information if you're interested.
-
-<p style="text-align: center"><a href="form"><button class="fancybutton"><img src="btn.png" height=45px width=45px style="box-shadow: none">Place an order now!</button></a></p>
-
+For inquiries, information, and support, please write a mail to [comms@dcutes.my.id](mailto://comms@dcutes.my.id).
 
 
 # Options
@@ -86,6 +83,3 @@ My art range is kinda broad, so I'll just place some examples below (click image
 </div>
 
 <br>
-
-# Support
-For further information and support, please write a mail to [comms@dcutes.my.id](mailto://comms@dcutes.my.id).
