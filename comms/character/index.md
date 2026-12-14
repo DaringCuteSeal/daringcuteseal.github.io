@@ -30,7 +30,7 @@ author_profile: true
 
 A 2D illustration containing one or more of your characters. See [#Size](#size) for pricing.
 
-For inquiries, information, and support, please write a mail to [comms@dcutes.my.id](mailto://comms@dcutes.my.id).
+For inquiries, information, and support, please write a mail to [comms@dcutes.my.id](mailto:comms@dcutes.my.id).
 
 
 # Options
