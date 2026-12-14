@@ -7,13 +7,48 @@ author_profile: true
 ---
 
 
-Hi! I'm Cikitta, otherwise known as Daringcuteseal. I'm a 17 year-old high school student. I'm a visual artist and I love illustrating and animating. I'm also a CS student; I've been learning competitive programming lately. I use Artix Linux btw and I love to give back to the amazing FOSS community.
+
+# About Me
+
+hii im Daringcuteseal, otherwise im Cikitta IRL.
+
+im a keyboard slammer and visual artist from 🇮🇩.
+
+im 17 right now. first touched coding in 2019 and have had it (somewhat) serious since 2021. i make stuff i like.
+
+i love linux & free and open source software. my biggest dream (which i've been somewhat doing) is to give back to the amazing FOSS community!
+
+im NOT a vibe coder.
+
+i use artix linux btw
 
 My fursona's a seal and she's Pearl (you can call me that too).
 
 <div style="text-align: center">
 	<a href="/misc/seadogs/pearl.png"><img src="/assets/image/pearl-chill.png" width=400px></a>
 </div>
+
+
+## favorites
+
+- subject: cs or computer engineering
+- hobbies: doing linux stuff, coding, game-making, painting, CGI/3d art stuff, 3d modelling, animation, hardware (not too hardcore), photography, creative writing, biking, fishkeeping
+- language: rust, C++ for competitive programming (sometimes)
+- shell: nu shell
+- distro: artix linux
+- desktop: hyprland
+- ide: neovim
+
+
+## fun facts
+
+- 2x provincial finalist (2025 and 2026) of OSN informatika (national science olympiad) in indonesia :D (only province cuz idk i lack the motivation to be lifeless and do competitive programming every day coZ i like building real stuff instead)
+- i hosted [Sunbeam Jakarta](https://sunbeam.hackclub.com/) in august 2026!
+- been daily driving linux since 2021
+- my first language is not indonesian nor english
+- i can solder SMD components with an iron without a microscope, smallest i've done is 0201
+- i'm good at formal indonesian. and has been for a long time. no accuse of ai pls :( context for foreigners: formal indonesian is very rarely spoken outside of extremely formal contexts like in academic papers or certain writings.
+- freethinker :D
 
 ---
 
