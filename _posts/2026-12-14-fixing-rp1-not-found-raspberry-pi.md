@@ -1,6 +1,5 @@
 ---
 title: Fixing a Broken Raspberry Pi 5 with "RP1 not found" Error
-toc: true
 tag:
 - tutorial
 - hardware
