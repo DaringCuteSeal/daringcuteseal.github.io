@@ -100,7 +100,7 @@ I wanted to tour around the city with my friend but they left first, misundersta
 
 Shenzhen is absolutely gorgeous and clean. The air was surprisingly very clean and fresh, as many people (if not everyone) uses electric vehicle there. Their metro is also really good. We didn't have to wait long until the next train comes. Everything from payment to the gates are really snappy.
 
-Huaqiangbei is awesome too. We visited a few stores there. I'm not sure about the names, but one of them is the SEG market! I got myself two Raspberry Pi 5 active coolers there, for the price of just one in my country[^2].
+Huaqiangbei is awesome too. We visited a few stores there. I'm not sure about the names, but one of them is the SEG market! I got myself two Raspberry Pi 5 active coolers there, for around the price of a genuine one[^2].
 
 
 ![corner of huaqiangbei](/blog/image/huaqiangbei1.jpg)
@@ -178,6 +178,6 @@ Thank you to Hack Club for this awesome event, as well as the staff who had work
 
 [^1]: I'm a Chinese Indonesian but I can't speak Mandarin; only a local Chinese dialect.
 
-[^2]: and then, while I was installing it at home, I somehow broke my Pi in the process. I might've applied too much pressure and cracked a solder joint or a trace. Be careful, these SBCs are fragile... rip insane amount of rupiah
+[^2]: It's almost identical to the official cooler and works fine so I don't mind. Also, while I was installing it at home, I somehow broke my Pi in the process. [Read my blog about it here](/blog/fixing-rp1-not-found-raspberry-pi/).
 
 [^3]: blessed 2 to 3 hour sleep
