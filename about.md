@@ -7,53 +7,54 @@ author_profile: true
 ---
 
 
+Hi! I'm Daringcuteseal, otherwise known as Cikitta IRL. I'm a keyboard slammer and visual artist from 🇮🇩.
 
-# About Me
+I'm 17 at the moment. First dived into coding in 2019 and have had it somewhat serious since 2021. I make anything that I like or find useful. I'm NOT a vibe coder.
 
-hii im Daringcuteseal, otherwise im Cikitta IRL.
-
-im a keyboard slammer and visual artist from 🇮🇩.
-
-im 17 right now. first touched coding in 2019 and have had it (somewhat) serious since 2021. i make stuff i like.
-
-i love linux & free and open source software. my biggest dream (which i've been somewhat doing) is to give back to the amazing FOSS community!
-
-im NOT a vibe coder.
-
-i use artix linux btw
-
-My fursona's a seal and she's Pearl (you can call me that too).
+I love Linux & free and open source software. My biggest dream (which I've been doing) is to give back meaningful contribution to the wonderful FOSS community!
 
 <div style="text-align: center">
 	<a href="/misc/seadogs/pearl.png"><img src="/assets/image/pearl-chill.png" width=400px></a>
 </div>
 
 
-## favorites
+## Favorites
 
-- subject: cs or computer engineering
-- hobbies: doing linux stuff, coding, game-making, painting, CGI/3d art stuff, 3d modelling, animation, hardware (not too hardcore), photography, creative writing, biking, fishkeeping
-- language: rust, C++ for competitive programming (sometimes)
-- shell: nu shell
-- distro: artix linux
-- desktop: hyprland
-- ide: neovim
+- Subjects: CS, computer engineering, visual art
+- Hobbies:
+    - Coding
+    - Doing Linux stuff
+    - Game-making
+    - Painting
+    - CGI/3d art stuff
+    - 3D modelling
+    - Animation
+    - Hardware or EE (not too hardcore)
+    - Photography
+    - Creative writing and blogging
+    - Biking
+    - Fishkeeping
+- Language: Rust, C++ for competitive programming (sometimes), C
+- Shell: Nu Shell
+- Distro: Artix Linux
+- Desktop: Hyprland
+- IDE: Neovim
 
 
-## fun facts
+## Fun Facts
 
-- 2x provincial finalist (2025 and 2026) of OSN informatika (national science olympiad) in indonesia :D (only province cuz idk i lack the motivation to be lifeless and do competitive programming every day coZ i like building real stuff instead)
-- i hosted [Sunbeam Jakarta](https://sunbeam.hackclub.com/) in august 2026!
-- been daily driving linux since 2021
-- my first language is not indonesian nor english
-- i can solder SMD components with an iron without a microscope, smallest i've done is 0201
-- i'm good at formal indonesian. and has been for a long time. no accuse of ai pls :( context for foreigners: formal indonesian is very rarely spoken outside of extremely formal contexts like in academic papers or certain writings.
-- freethinker :D
+- 2x provincial finalist (2025 and 2026) of OSN informatika (a national science olympiad) in Indonesia :D
+- I hosted [Sunbeam Jakarta](https://sunbeam.hackclub.com/) in August 2026!
+- I've been daily driving Linux since 2021.
+- My first language is not Indonesian nor English.
+- I can solder SMD components with an iron, without a microscope. Smallest I've done is of 0201 size.
+- I've been good at formal Indonesian since long ago. (context: the kind of Indonesian that natives speak on a daily basis is wildly different compared to the formal one)
+- A proud freethinker.
 
 ---
 
 # More Social Links
-The quickest way to contact me is probably through my Discord or my email.
+The quickest way to contact me is probably through my email.
 
 * <i class="fab fa-fw fa-discord"></i> [Discord server][discord_server]
 * <i class="fas fa-fw fa-cubes"></i> [Sketchfab][sketchfab]
