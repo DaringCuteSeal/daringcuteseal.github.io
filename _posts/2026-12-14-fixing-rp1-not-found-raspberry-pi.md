@@ -34,5 +34,5 @@ I didn't have much choice other than to soldering the capacitor back, though. I 
 
 I then cleaned both sides of the board with some IPA. And.. voilà! The Raspberry Pi was revived.
 
-[^1]: https://www.raspberrypi.com/documentation/computers/io-controllers.html
+[^1]: [https://www.raspberrypi.com/documentation/computers/io-controllers.html](https://www.raspberrypi.com/documentation/computers/io-controllers.html)
 [^2]: I do actually own a heat gun but I prefer to use a soldering iron when it's still possible because I can easily control where the heat actually goes.
