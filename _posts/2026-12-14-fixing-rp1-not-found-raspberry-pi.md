@@ -26,7 +26,7 @@ I dug around the internet to see if anyone has encountered something similar—a
 
 Apparently, I did find a missing capacitor near the RP1 chip as well! I wasn't really sure if it was missing right after my cooler change, though. I blasted my heat gun to the RP1 area right after I encountered the Pi's error. I thought that that's when I had knocked out the capacitor, and that the missing capacitor wasn't the actual culprit.
 
-I didn't have much choice other than to soldering the capacitor back, though. I bought myself some 50 of 100 nF 0201 SMD capacitors. Yesterday, I soldered the missing capacitor with a knife tip soldering iron, some solder paste, and a fine set of tweezers. It was my first time soldering something as small as an 0201 component. It wasn't as bad as I thought, honestly—even without a heat gun[^2]. My eyes are still good enough too for me to not rely on a soldering microscope.
+I didn't have much choice other than to solder the capacitor back, though. I bought myself some 50 of 100 nF 0201 SMD capacitors. Yesterday, I soldered the missing capacitor with a knife tip soldering iron, some solder paste, and a fine set of tweezers. It was my first time soldering something as small as an 0201 component. It wasn't as bad as I thought, honestly—even without a heat gun[^2]. My eyes are still good enough too for me to not rely on a soldering microscope.
 
 
 ![Image showing the missong capacitor being soldered](/blog/image/rp1-soldering.jpg)
